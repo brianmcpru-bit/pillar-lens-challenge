@@ -1,0 +1,56 @@
+# Pillar Lens Build Challenge — submission manifest
+#
+# Every submission must include a submission.yaml file at the repo root.
+# The evaluator reads this file to launch your MCP server over stdio.
+#
+# Copy this template, fill it in, rename to submission.yaml.
+
+# How the evaluator launches your MCP server.
+# Must be a single command, or a list of argv parts.
+# The server must speak MCP over stdio.
+server_command: "python server.py"
+
+# Working directory where server_command should run, relative to the repo root.
+# Leave blank to use the repo root itself.
+server_cwd: ""
+
+# Environment variables the server needs at launch.
+# Secrets stay out of the repo. Use placeholders and we will inject real values.
+server_env:
+  PILLAR_LENS_DATA_PATH: "./data/synthetic_intelliflo_export.json"
+
+# Your deployed adviser dashboard. Must be reachable over HTTPS.
+# The evaluator does not hit this URL; Claude uses it during qualitative scoring.
+dashboard_url: "https://your-app.vercel.app"
+
+# Link to a short demo video (Loom, YouTube unlisted, Vimeo). Under 5 minutes.
+# Walk through: one adviser task, how the dashboard surfaces it, what the MCP did.
+demo_video_url: "https://loom.com/share/xxxx"
+
+# Required tools your MCP server must expose. List them here so the evaluator
+# can confirm your understanding matches the brief.
+required_tools:
+  - list_clients
+  - get_client_positions
+  - get_client_fees
+  - estimate_cost_to_serve
+  - reconcile_client
+  - find_anomalies
+
+# Your contact block. This is what gets sent to Brian for the founder call
+# shortlist if you rank in the top 10.
+contact:
+  name: ""
+  email: ""
+  github: ""
+  linkedin: ""
+  location: ""   # e.g. "Edinburgh, UK" — Scotland-based and UK-based candidates preferred
+  timezone: ""   # e.g. "Europe/London"
+
+# Short notes. Anything the evaluator should know.
+# Fee resolution choice, cost-to-serve assumptions, known limitations,
+# what you would build next if this became a real product.
+notes: |
+  I used X for fee resolution because ...
+  My cost-to-serve model is ...
+  Next step would be ...

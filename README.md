@@ -42,7 +42,7 @@ When you are ready:
 2. Add a `submission.yaml` at the repo root using [this template](./submission_manifest.example.yaml). Include your deployed dashboard URL and a demo video under five minutes.
 3. Email [brian@pillarcs.co.uk](mailto:brian@pillarcs.co.uk) with the repo URL.
 
-Submission window opens Monday 27 April 2026 at 09:00 BST and closes Thursday 30 April 2026 at 09:00 BST.
+Submission window opens Monday 20 April 2026 at 09:00 BST and closes Thursday 23 April 2026 at 09:00 BST.
 
 ## Data and terms
 

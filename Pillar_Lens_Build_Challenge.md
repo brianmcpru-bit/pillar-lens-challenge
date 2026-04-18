@@ -126,7 +126,7 @@ Scoring is reproducible. Every entrant who asks gets their full scorecard after 
 
 ## Timeline
 
-- **Kickoff:** challenge opens [TBD — target Monday 27 April 2026]
+- **Kickoff:** challenge opens Monday 20 April 2026, 09:00 BST. Submissions close Thursday 23 April 2026, 09:00 BST.
 - **Clarifications window:** 48 hours after kickoff, open Q&A thread in GitHub Discussions on the challenge repo
 - **Deadline:** 72 hours after kickoff, 23:59 UK time
 - **Review:** 5 working days
